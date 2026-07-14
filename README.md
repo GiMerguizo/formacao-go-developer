@@ -24,3 +24,7 @@ go build nome_arquivo.go // ex.: go build hello.go
 // executar o arquivo
 go run nome_arquivo.go
 ```
+
+## Referências
+### Links Oficiais
+- [Go Playground](https://go.dev/play/)
